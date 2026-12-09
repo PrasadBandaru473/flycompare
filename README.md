@@ -9,6 +9,8 @@ Wego and others, with all prices converted to AED.
 - `mobile/` — React + Capacitor iOS app. Also runs in a desktop browser.
 - `scripts/` — one-off probes used while working out each site's API.
 
+<img src="docs/screenshots/price-comparison.png" alt="Price comparison sheet over a Cleartrip itinerary in the iOS app" width="280">
+
 ## Requirements
 
 - Node.js 20 or newer
