@@ -1,0 +1,8 @@
+node_modules
+dist
+.env
+*.log
+.DS_Store
+ios/App/Pods
+ios/App/App/public
+dist_*

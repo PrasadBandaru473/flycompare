@@ -1,0 +1,9 @@
+.DS_Store
+__pycache__/
+scripts/out/
+backend/_*.mts
+vite.config.ts.timestamp-*.mjs
+AE-overview-*.xml
+current-ar.xml
+mobile/b_*/
+mobile/db_*/
